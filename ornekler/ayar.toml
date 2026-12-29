@@ -1,0 +1,9 @@
+# Belirtilmeyen ayarlar varsayılan değerini korur.
+ssh_esik = 5            # pencere içindeki hatalı giriş sayısı
+ssh_pencere_sn = 300
+sprey_kullanici = 5     # farklı kullanıcı adı sayısı
+sprey_deneme_orani = 3.0
+ele_gecirme_sn = 3600
+tarama_esik = 20        # 403/404 dönen farklı yol sayısı
+tarama_pencere_sn = 60
+guvenilir_aglar = ["10.0.0.0/8"]
